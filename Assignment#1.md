@@ -6,8 +6,8 @@ A smartphone is a mobile device that has wifi, cellular and a running system. It
 ## Methodology
 Communication with a smartphone is quite easy, from video chat and calling to texting and sending videos and pictures to one another. Early problems were often faced because of being introduced and being new to the operating systems and smartphones. The smartphones and the communication with them are so important because they make everything easier and more accessible with everyone that uses them. 
 ## Results
-![2008 iPhone, first released](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbgr.com%2F2015%2F04%2F07%2Foriginal-iphone-reaction-comments%2F&psig=AOvVaw0LrP8bxuduficq_U3mIpHE&ust=1600481524017000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOiPy7fQ8esCFQAAAAAdAAAAABAE)
-![2020 iPhone. latest released](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.apple.com%2Fshop%2Fbuy-iphone%2Fiphone-11-pro%2F6.5-inch-display-64gb-space-gray-unlocked&psig=AOvVaw3-u-F0qxzCkrV42nCEG6aw&ust=1600481612832000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDvjOXQ8esCFQAAAAAdAAAAABAD)
+[2008 iPhone, first released](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbgr.com%2F2015%2F04%2F07%2Foriginal-iphone-reaction-comments%2F&psig=AOvVaw0LrP8bxuduficq_U3mIpHE&ust=1600481524017000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOiPy7fQ8esCFQAAAAAdAAAAABAE)
+[2020 iPhone. latest released](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.apple.com%2Fshop%2Fbuy-iphone%2Fiphone-11-pro%2F6.5-inch-display-64gb-space-gray-unlocked&psig=AOvVaw3-u-F0qxzCkrV42nCEG6aw&ust=1600481612832000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDvjOXQ8esCFQAAAAAdAAAAABAD)
 ## Conclusion
 From early aged smartphones when they were first introduced, to smartphones now in 2020, lots has changed and improved for the better. We know how important they are, how easy it makes communication for everyone around the United States and the world. 
 ## References 

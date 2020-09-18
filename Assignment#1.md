@@ -1,19 +1,16 @@
 # SmartPhone
 ## Abstract
-Basic details of the project that we are going to cover throughout the wiki report. (different smartphones)
+There are so many different smartphones, from different types of companies. They have all started with apple, but all smartphones have improved to be better, get more high tech and more advanced.
 ## Introduction
-What is a smartphone
-Operating systems of smartphones
-types of smartphones
-Advantages and Disadvantages of smartphones
+A smartphone is a mobile device that has wifi, cellular and a running system. It goes beyond a text message and a phone call, it is videos, games, pictures, email, etc. There are tons of different operating systems in smartphones, from Android OS, IOS, Bada, Blackberry OS, MeeGo OS, and more. Smartphones vary through different companies you would want to use, there are iPhone, Android, and Samsung. There are tons more, but those three are the most popular and most used nowadays. The smartphones hurt and help you, they make contacting so much easier and quicker, since there is texting and calling and video chatting, it makes contacting easier and more helpful for distance calls and close calls. It is small, the smartphones are known to be small, pocket size, you can just fit it into your back pocket and go along with your day. The disadvantage of them though, they have became so popular that teenagers and young kids have become heavily addicted to them and it becomes a problem. 
 ## Methodology
-human communications with technology, early problems, why mobility is important, and why we need internet facility in a smartphone
+Communication with a smartphone is quite easy, from video chat and calling to texting and sending videos and pictures to one another. Early problems were often faced because of being introduced and being new to the operating systems and smartphones. The smartphones and the communication with them are so important because they make everything easier and more accessible with everyone that uses them. 
 ## Results
-discuss about the good and bad factors pf smartphones after they were introduced 2007
-two images about human life before smartphone and now
+![2008 iPhone, first released](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbgr.com%2F2015%2F04%2F07%2Foriginal-iphone-reaction-comments%2F&psig=AOvVaw0LrP8bxuduficq_U3mIpHE&ust=1600481524017000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOiPy7fQ8esCFQAAAAAdAAAAABAE)
+![2020 iPhone. latest released](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.apple.com%2Fshop%2Fbuy-iphone%2Fiphone-11-pro%2F6.5-inch-display-64gb-space-gray-unlocked&psig=AOvVaw3-u-F0qxzCkrV42nCEG6aw&ust=1600481612832000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDvjOXQ8esCFQAAAAAdAAAAABAD)
 ## Conclusion
-whatever you discussed, conclude it briefly 
+From early aged smartphones when they were first introduced, to smartphones now in 2020, lots has changed and improved for the better. We know how important they are, how easy it makes communication for everyone around the United States and the world. 
 ## References 
-from where you got all the help
-EASYBIB
-
+Christensson, Per. "Smartphone Definition." TechTerms. Sharpened Productions, 30 July 2010. Web. 17 September 2020. <https://techterms.com/definition/smartphone>.
+Beal, Vangie. “Mobile Operating Systems (Mobile OS) Explained.” Mobile Operating Systems (Mobile OS) Explained by Webopedia.com, www.webopedia.com/DidYouKnow/Hardware_Software/mobile-operating-systems-mobile-os-explained.html. 
+“History of the IPhone.” Wikipedia, Wikimedia Foundation, 3 Sept. 2020, en.wikipedia.org/wiki/History_of_the_iPhone. 

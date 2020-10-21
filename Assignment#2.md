@@ -7,7 +7,7 @@ Multi-Threading in operating systems is defined as the operating system processe
 Communication with a smartphone is quite easy, from video chat and calling to texting and sending videos and pictures to one another. Early problems were often faced because of being introduced and being new to the operating systems and smartphones. The smartphones and the communication with them are so important because they make everything easier and more accessible with everyone that uses them. 
 ## Results
 [Difference with Kernel and User Threads](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.tutorialspoint.com%2Foperating_system%2Fos_multi_threading.htm&psig=AOvVaw3DiHp9zVSMpHZl-NLSc9fh&ust=1603388005238000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOiGoIOcxuwCFQAAAAAdAAAAABAD)
-[2020 iPhone. latest released](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.apple.com%2Fshop%2Fbuy-iphone%2Fiphone-11-pro%2F6.5-inch-display-64gb-space-gray-unlocked&psig=AOvVaw3-u-F0qxzCkrV42nCEG6aw&ust=1600481612832000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDvjOXQ8esCFQAAAAAdAAAAABAD)
+[, Multi Threading in Operating System](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.wikitechy.com%2Ffinal-year-project%2Fdotnet%2Fserver-hacking%2Fwhat-is-multithreading&psig=AOvVaw11J9IGJ7s_nFV1uiR42T0z&ust=1603388257144000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLDR2fCcxuwCFQAAAAAdAAAAABAJ)
 ## Conclusion
 From early aged smartphones when they were first introduced, to smartphones now in 2020, lots has changed and improved for the better. We know how important they are, how easy it makes communication for everyone around the United States and the world. 
 ## References 

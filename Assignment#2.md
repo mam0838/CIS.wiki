@@ -12,4 +12,5 @@ Multi-Threading in operating systems is a technique itself, it is given to us to
 ## Conclusion
 Multi-Threading is important for an operating system, it gives lots of advantages to user who chose to use it and have it on their operating system. With the two different types of Multi-Threading, it gives user an opportunity and a chance to change how they want to Multi-Task/Multi-Thread.
 ## References 
-https://www.tutorialspoint.com/operating_system/os_multi_threading.htm
+"Operating System - Multi-Threading." Tutorialspoint. Web. 21 Oct. 2020. https://www.tutorialspoint.com/operating_system/os_multi_threading.htm
+"What Are Threads?" Studytonight.com. Web. 21 Oct. 2020. https://www.studytonight.com/operating-system/multithreading

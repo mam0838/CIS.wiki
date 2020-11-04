@@ -13,5 +13,9 @@ Google Chrome Operating System is its own technique, it has so many different ty
 Google Chrome OS is a highly used operating system, because of its fast reaction time, and its ability to discover and explore the internet and world with the touch a few buttons. Since Chrome OS is so easy, the popularity of it and usage of it throughout the United States, and even the world is outrages. Yes, there are problems, just like every operating system out there, as long as they are fixed in every update and worked through, all is good. The way Chrome OS is so simple, it's very easy to function and work, but also is easy to learn and work around when struggling with it.
 ## References
 Bonheur, Kristoffer. “Advantages and Disadvantages of Chrome OS.” Version Daily, 7 June 2019, www.versiondaily.com/advantages-disadvantages-chrome-os/. 
-Rouse, Margaret. “What Is Google Chrome OS? - Definition from WhatIs.com.” WhatIs.com, TechTarget, 3 Feb. 2012, whatis.techtarget.com/definition/Google-Chrome-OS. 
+
+
+Rouse, Margaret. “What Is Google Chrome OS? - Definition from WhatIs.com.” WhatIs.com, TechTarget, 3 Feb. 2012, www.whatis.techtarget.com/definition/Google-Chrome-OS. 
+
+
 Lacoma, Tyler. “Common Chromebook Problems and How to Fix Them.” Digital Trends, Digital Trends, 28 Oct. 2020, www.digitaltrends.com/computing/common-chromebook-problems-and-how-to-fix-them/. 

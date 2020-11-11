@@ -1,4 +1,6 @@
-## Assignment 4
+# Assignment 4
+## Molly McPheeters
+### CIS Class
 
 Over the time of being in the class I have learned lots of good and new information that I will put to good use my next four years here and even when I get a job in the future. The information I have learned about different computers, the different parts inside and outside of a computer, the hardware and the software of them. When I picked this major, it wasn't because of the money or the jobs I would get, I genuinely love listening and learning about the knowledge of computers. I hate coding personally, but I love going inside the computers and motherboards and fixing them and being able to explain to people how to fix them and what everything is in and on them. 
 

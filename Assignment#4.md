@@ -1,3 +1,5 @@
-# Assignment 4
+## Assignment 4
 
+Over the time of being in the class I have learned lots of good and new information that I will put to good use my next four years here and even when I get a job in the future. The information I have learned about different computers, the different parts inside and outside of a computer, the hardware and the software of them. When I picked this major, it wasn't because of the money or the jobs I would get, I genuinely love listening and learning about the knowledge of computers. I hate coding personally, but I love going inside the computers and motherboards and fixing them and being able to explain to people how to fix them and what everything is in and on them. 
 
+One thing that I really enjoyed listening and learning about was when you were going through the slides about operating systems. The background of the operating systems interest me because it is fun learning how they were made and what parts go into making them. When mentioning the types of operating systems, it is amazing to see that people have created so many different operating systems, but made them look so different from each other. From Linux to Google then to Mac, it is interesting to look into them and see the background of how they originally started to how advanced they are now and the details that really went into creating them. 
